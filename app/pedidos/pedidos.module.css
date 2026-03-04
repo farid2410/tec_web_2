@@ -1,0 +1,222 @@
+/* =========================
+   GLOBAL
+========================= */
+.container {
+  min-height: 100vh;
+  background: #f4f4f4;
+  padding: 60px 80px;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+}
+
+.loading {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  background: #f4f4f4;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.backBtn {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.backBtn:hover {
+  background: black;
+  color: white;
+}
+
+/* =========================
+   GRID
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* HEADER CARD */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardHeader h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.date {
+  font-size: 13px;
+  color: #888;
+}
+
+/* INFO GRID */
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.infoBlock strong {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #999;
+}
+
+.infoBlock p {
+  margin-top: 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.userId {
+  font-family: monospace;
+  background: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+/* PRODUCTOS */
+.productsList {
+  background: #fafafa;
+  padding: 15px 20px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.productsList strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.productsList ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.productsList li {
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.itemSubtotal {
+  color: #888;
+}
+
+/* FOOTER */
+.cardFooter {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TOTAL */
+.totalBlock {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.totalBlock strong {
+  margin-left: 8px;
+}
+
+/* ACCIONES */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actions label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+/* SELECT */
+.statusSelect {
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.statusSelect:hover {
+  border-color: black;
+}
+
+/* ESTADOS (más elegantes que antes) */
+.pagado {
+  color: #2563eb;
+}
+
+.enviado {
+  color: #d97706;
+}
+
+.entregado {
+  color: #059669;
+}
+
+.cancelado {
+  color: #dc2626;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 120px;
+}
