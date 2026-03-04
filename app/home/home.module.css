@@ -1,0 +1,247 @@
+/* =========================
+   GLOBAL
+========================= */
+.container {
+  min-height: 100vh;
+  background: #f4f4f4;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+}
+
+.loading {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  background: #f4f4f4;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: white;
+  padding: 22px 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  opacity: 0.7;
+}
+
+.navLinks {
+  display: flex;
+  gap: 30px;
+  margin-left: 40px;
+}
+
+.navLinks a {
+  color: #555;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.navLinks a:hover {
+  color: black;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.userEmail {
+  font-size: 13px;
+  color: #777;
+}
+
+.logoutBtn {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logoutBtn:hover {
+  background: black;
+  color: white;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  background: linear-gradient(to bottom, #ffffff, #f0f0f0);
+  padding: 160px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  font-size: 18px;
+}
+
+.heroBtn {
+  margin-top: 40px;
+  padding: 14px 35px;
+  border: 1px solid black;
+  background: black;
+  color: white;
+  font-weight: 700;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.heroBtn:hover {
+  background: #333;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.productsSection {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.productsSection h3 {
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* =========================
+   CARD STREET CLEAN
+========================= */
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.imageWrapper {
+  overflow: hidden;
+}
+
+.productImg {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.card:hover .productImg {
+  transform: scale(1.05);
+}
+
+/* Badge categoría */
+.categoryBadge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: black;
+  color: white;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 20px;
+}
+
+/* Contenido */
+.cardBody {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brandTag {
+  color: #999;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cardBody h4 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 900;
+  color: black;
+}
+
+.buyBtn {
+  margin-top: 15px;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buyBtn:hover {
+  background: #333;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  border-top: 1px solid #eee;
+}

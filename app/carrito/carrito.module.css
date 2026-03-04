@@ -1,0 +1,246 @@
+/* =========================
+   GLOBAL
+========================= */
+.container {
+  min-height: 100vh;
+  background: #f4f4f4;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+  padding-bottom: 100px;
+}
+
+.loading {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  background: #f4f4f4;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  background: white;
+  padding: 30px 80px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.backBtn {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.backBtn:hover {
+  background: black;
+  color: white;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.content {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 0 80px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 50px;
+}
+
+@media (max-width: 1000px) {
+  .content {
+    grid-template-columns: 1fr;
+    padding: 0 30px;
+  }
+}
+
+/* =========================
+   LISTA PRODUCTOS
+========================= */
+.list {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.list h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+/* ITEM */
+.itemCard {
+  display: flex;
+  gap: 30px;
+  padding: 30px 0;
+  border-bottom: 1px solid #eee;
+  transition: 0.3s ease;
+}
+
+.itemCard:last-child {
+  border-bottom: none;
+}
+
+.itemCard:hover {
+  transform: translateY(-5px);
+}
+
+.itemCard img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* INFO */
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.itemInfo h3 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.itemInfo p {
+  font-size: 13px;
+  font-weight: 700;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.itemInfo span {
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* PRECIO + ELIMINAR */
+.itemTotal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.itemTotal p {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.itemTotal button {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  color: #777;
+  transition: 0.3s;
+}
+
+.itemTotal button:hover {
+  color: black;
+}
+
+/* =========================
+   SUMMARY
+========================= */
+.summary {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  height: fit-content;
+  position: sticky;
+  top: 120px;
+}
+
+.summary h2 {
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+.total {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  font-size: 20px;
+  font-weight: 900;
+  color: black;
+}
+
+/* BOTÓN */
+.checkoutBtn {
+  margin-top: 35px;
+  width: 100%;
+  padding: 15px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.checkoutBtn:hover {
+  background: #333;
+}
+
+/* =========================
+   EMPTY
+========================= */
+.empty {
+  text-align: center;
+  margin-top: 150px;
+}
+
+.empty p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.shopBtn {
+  padding: 14px 35px;
+  border-radius: 40px;
+  background: black;
+  color: white;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.shopBtn:hover {
+  background: #333;
+}
