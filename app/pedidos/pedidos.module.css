@@ -3,10 +3,17 @@
 ========================= */
 .container {
   min-height: 100vh;
+<<<<<<< HEAD
   background: var(--bg-global, #fafafa);
   padding: clamp(28px, 5vw, 60px) clamp(16px, 5vw, 80px);
   font-family: var(--font-main, sans-serif);
   color: var(--text-main, #111);
+=======
+  background: #f4f4f4;
+  padding: 60px 80px;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .loading {
@@ -14,9 +21,15 @@
   display: flex;
   justify-content: center;
   align-items: center;
+<<<<<<< HEAD
   font-size: clamp(15px, 2vw, 18px);
   font-weight: 600;
   background: var(--bg-global, #fafafa);
+=======
+  font-size: 18px;
+  font-weight: 600;
+  background: #f4f4f4;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* =========================
@@ -25,6 +38,7 @@
 .header {
   display: flex;
   align-items: center;
+<<<<<<< HEAD
   gap: clamp(14px, 2.5vw, 30px);
   margin-bottom: clamp(28px, 4vw, 50px);
   flex-wrap: wrap;
@@ -35,11 +49,21 @@
   font-weight: 900;
   margin: 0;
   letter-spacing: -0.5px;
+=======
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 900;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .backBtn {
   background: transparent;
   border: 1px solid #ddd;
+<<<<<<< HEAD
   padding: clamp(6px, 1vw, 8px) clamp(14px, 2vw, 18px);
   border-radius: 30px;
   font-weight: 600;
@@ -54,6 +78,17 @@
 .backBtn:hover {
   background: var(--color-black, #111);
   border-color: var(--color-black, #111);
+=======
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.backBtn:hover {
+  background: black;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
   color: white;
 }
 
@@ -62,8 +97,13 @@
 ========================= */
 .grid {
   display: grid;
+<<<<<<< HEAD
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
   gap: clamp(14px, 2.5vw, 30px);
+=======
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 30px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* =========================
@@ -71,6 +111,7 @@
 ========================= */
 .card {
   background: white;
+<<<<<<< HEAD
   border-radius: 18px;
   padding: clamp(18px, 2.5vw, 30px);
   display: flex;
@@ -106,12 +147,44 @@
   font-size: clamp(11px, 1vw, 13px);
   color: #aaa;
   white-space: nowrap;
+=======
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* HEADER CARD */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardHeader h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.date {
+  font-size: 13px;
+  color: #888;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* INFO GRID */
 .infoGrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+<<<<<<< HEAD
   gap: clamp(10px, 1.5vw, 15px);
 }
 
@@ -128,11 +201,27 @@
   margin-top: 4px;
   font-weight: 600;
   font-size: clamp(12px, 1.2vw, 14px);
+=======
+  gap: 15px;
+  font-size: 14px;
+}
+
+.infoBlock strong {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #999;
+}
+
+.infoBlock p {
+  margin-top: 5px;
+  font-weight: 600;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
   color: #333;
 }
 
 .userId {
   font-family: monospace;
+<<<<<<< HEAD
   background: #f5f5f5;
   padding: 3px 8px;
   border-radius: 6px;
@@ -140,30 +229,45 @@
   word-break: break-all;
   color: #666;
   border: 1px solid #efefef;
+=======
+  background: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 8px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* PRODUCTOS */
 .productsList {
   background: #fafafa;
+<<<<<<< HEAD
   padding: clamp(12px, 1.5vw, 16px) clamp(14px, 2vw, 20px);
   border-radius: 12px;
   font-size: clamp(12px, 1.2vw, 14px);
   border: 1px solid #f0f0f0;
+=======
+  padding: 15px 20px;
+  border-radius: 15px;
+  font-size: 14px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .productsList strong {
   display: block;
   margin-bottom: 10px;
+<<<<<<< HEAD
   font-size: clamp(10px, 0.9vw, 11px);
   text-transform: uppercase;
   color: #aaa;
   letter-spacing: 0.5px;
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .productsList ul {
   list-style: none;
   padding: 0;
   margin: 0;
+<<<<<<< HEAD
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -179,11 +283,23 @@
 .itemSubtotal {
   color: #aaa;
   white-space: nowrap;
+=======
+}
+
+.productsList li {
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.itemSubtotal {
+  color: #888;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* FOOTER */
 .cardFooter {
   margin-top: auto;
+<<<<<<< HEAD
   padding-top: clamp(14px, 2vw, 20px);
   border-top: 1px solid #f0f0f0;
   display: flex;
@@ -191,10 +307,18 @@
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
+=======
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* TOTAL */
 .totalBlock {
+<<<<<<< HEAD
   font-size: clamp(15px, 1.8vw, 18px);
   font-weight: 800;
   white-space: nowrap;
@@ -202,6 +326,14 @@
 
 .totalBlock strong {
   margin-left: 6px;
+=======
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.totalBlock strong {
+  margin-left: 8px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* ACCIONES */
@@ -209,6 +341,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+<<<<<<< HEAD
   flex-wrap: wrap;
 }
 
@@ -217,10 +350,19 @@
   font-weight: 600;
   color: #888;
   white-space: nowrap;
+=======
+}
+
+.actions label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* SELECT */
 .statusSelect {
+<<<<<<< HEAD
   padding: clamp(7px, 1vw, 9px) clamp(10px, 1.5vw, 14px);
   border-radius: 10px;
   border: 1px solid #ddd;
@@ -240,10 +382,42 @@
 .enviado   { color: #d97706; }
 .entregado { color: #059669; }
 .cancelado { color: #dc2626; }
+=======
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.statusSelect:hover {
+  border-color: black;
+}
+
+/* ESTADOS (más elegantes que antes) */
+.pagado {
+  color: #2563eb;
+}
+
+.enviado {
+  color: #d97706;
+}
+
+.entregado {
+  color: #059669;
+}
+
+.cancelado {
+  color: #dc2626;
+}
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 
 /* EMPTY */
 .empty {
   text-align: center;
+<<<<<<< HEAD
   font-size: clamp(15px, 2vw, 18px);
   margin-top: clamp(60px, 10vw, 120px);
   color: #aaa;
@@ -275,4 +449,8 @@
   .statusSelect {
     flex: 1;
   }
+=======
+  font-size: 18px;
+  margin-top: 120px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }

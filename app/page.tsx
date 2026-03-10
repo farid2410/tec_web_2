@@ -77,7 +77,13 @@ export default function LoginPage() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
           />
+<<<<<<< HEAD
           
+=======
+          <span className="forgot-password">
+            <a href="#">Forgot Password ?</a>
+          </span>
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
           <button 
             className="login-button" 
             type="submit" 
@@ -88,15 +94,23 @@ export default function LoginPage() {
         </form>
 
         <div className="social-account-container">
+<<<<<<< HEAD
           <span className="title">
             <a href="registro">Crear cuenta</a>
           </span>
+=======
+          <span className="title">Or Sign in with</span>
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
           <div className="social-accounts">
             {/* ... Iconos sociales ... */}
           </div>
         </div>
         <span className="agreement">
+<<<<<<< HEAD
           <a href="#">Acuerdo de licencia de usuario</a>
+=======
+          <a href="#">Learn user licence agreement</a>
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         </span>
       </div>
     </div>

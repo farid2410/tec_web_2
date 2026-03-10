@@ -48,7 +48,11 @@ export default function AdministrarPedidosPage() {
     const fetchPedidos = async () => {
       const { data: { user } } = await supabase.auth.getUser();
       
+<<<<<<< HEAD
       // Verificación de seguridad básica
+=======
+      // Verificación de seguridad básica (puedes mejorarla con RLS en Supabase)
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
       if (!user || user.email !== 'fexen80441@bultoc.com') {
         alert("Acceso denegado. Solo para administradores.");
         router.push('/home');
@@ -132,11 +136,18 @@ export default function AdministrarPedidosPage() {
               </div>
 
               <div className={styles.infoGrid}>
+<<<<<<< HEAD
                 {/* AQUI MOSTRAMOS EL ID ORIGINAL (El código UUID) */}
                 <div className={styles.infoBlock}>
                   <strong>Cliente (ID):</strong>
                   <p className={styles.userId} title={pedido.usuario_id}>
                     {pedido.usuario_id.split('-')[0]}... 
+=======
+                <div className={styles.infoBlock}>
+                  <strong>Cliente (ID):</strong>
+                  <p className={styles.userId} title={pedido.usuario_id}>
+                    {pedido.usuario_id.split('-')[0]}... {/* Mostramos solo el inicio del UUID */}
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
                   </p>
                 </div>
                 <div className={styles.infoBlock}>
@@ -154,7 +165,11 @@ export default function AdministrarPedidosPage() {
                 <ul>
                   {pedido.pedidos_detalle.map(detalle => (
                     <li key={detalle.id}>
+<<<<<<< HEAD
                       {detalle.cantidad}x {detalle.productos?.nombre || 'Producto'} 
+=======
+                      {detalle.cantidad}x {detalle.productos.nombre} 
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
                       <span className={styles.itemSubtotal}> (Bs. {detalle.subtotal})</span>
                     </li>
                   ))}

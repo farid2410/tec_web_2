@@ -30,9 +30,12 @@ export default function HomePage() {
   const [cartCount, setCartCount] = useState<number>(0);
   const [loading, setLoading] = useState(true);
   const [addingId, setAddingId] = useState<number | null>(null);
+<<<<<<< HEAD
   const [addedId, setAddedId] = useState<number | null>(null);
   const [navScrolled, setNavScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 
   const supabase = useMemo(
     () =>
@@ -45,6 +48,7 @@ export default function HomePage() {
 
   const isAdmin = user?.email === 'fexen80441@bultoc.com';
 
+<<<<<<< HEAD
   // Detectar scroll para cambiar estilo del navbar
   useEffect(() => {
     const handleScroll = () => setNavScrolled(window.scrollY > 40);
@@ -52,6 +56,8 @@ export default function HomePage() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
   const fetchCartCount = async (userId: string) => {
     const { data } = await supabase
       .from('pedidos')
@@ -74,7 +80,11 @@ export default function HomePage() {
       const { data: { user }, error } = await supabase.auth.getUser();
 
       if (error || !user) {
+<<<<<<< HEAD
         router.push('/');
+=======
+        router.push('/login');
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         return;
       }
 
@@ -98,12 +108,24 @@ export default function HomePage() {
     init();
   }, [router, supabase]);
 
+<<<<<<< HEAD
   const handleAddToCart = async (producto: Producto) => {
     if (!user) return router.push('/');
+=======
+  /* ============================================================
+     LÓGICA CORREGIDA: ADD TO CART (Incrementar Cantidad)
+  ============================================================ */
+  const handleAddToCart = async (producto: Producto) => {
+    if (!user) return router.push('/login');
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 
     try {
       setAddingId(producto.id);
 
+<<<<<<< HEAD
+=======
+      // 1. Obtener o crear el pedido 'pendiente' (el carrito)
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
       let { data: pedido } = await supabase
         .from('pedidos')
         .select('id')
@@ -118,11 +140,19 @@ export default function HomePage() {
           .from('pedidos')
           .insert([{ usuario_id: user.id, estado: 'pendiente', total: 0 }])
           .select().single();
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         if (errorCrear) throw errorCrear;
         pedidoId = nuevoPedido.id;
       }
 
+<<<<<<< HEAD
+=======
+      // 2. BUSCAR SI EL PRODUCTO YA ESTÁ EN EL CARRITO
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
       const { data: detalleExistente, error: errorBusqueda } = await supabase
         .from('pedidos_detalle')
         .select('id, cantidad')
@@ -133,6 +163,10 @@ export default function HomePage() {
       if (errorBusqueda) throw errorBusqueda;
 
       if (detalleExistente) {
+<<<<<<< HEAD
+=======
+        // 3. SI EXISTE: Actualizar cantidad y subtotal
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         const nuevaCantidad = detalleExistente.cantidad + 1;
         const { error: errorUpdate } = await supabase
           .from('pedidos_detalle')
@@ -144,6 +178,10 @@ export default function HomePage() {
 
         if (errorUpdate) throw errorUpdate;
       } else {
+<<<<<<< HEAD
+=======
+        // 4. SI NO EXISTE: Insertar nueva fila
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         const { error: errorInsert } = await supabase
           .from('pedidos_detalle')
           .insert([{
@@ -157,6 +195,7 @@ export default function HomePage() {
         if (errorInsert) throw errorInsert;
       }
 
+<<<<<<< HEAD
       await fetchCartCount(user.id);
 
       // Feedback visual: mostrar "¡Añadido!" brevemente
@@ -165,6 +204,13 @@ export default function HomePage() {
 
     } catch (err) {
       console.error('Error al añadir al carrito:', err);
+=======
+      // 5. Actualizar el contador visual
+      await fetchCartCount(user.id);
+
+    } catch (err) {
+      console.error("Error al añadir al carrito:", err);
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
     } finally {
       setAddingId(null);
     }
@@ -172,6 +218,7 @@ export default function HomePage() {
 
   const handleLogout = async () => {
     await supabase.auth.signOut();
+<<<<<<< HEAD
     router.push('/');
   };
 
@@ -207,12 +254,29 @@ export default function HomePage() {
             <Link href="/categorias">Categorías</Link>
             <span onClick={() => scrollToSection('ubicacion')}>Ubicación</span>
             <span onClick={() => scrollToSection('redes')}>Redes</span>
+=======
+    router.push('/login');
+  };
+
+  if (loading) return <div className={styles.loading}>Cargando catálogo...</div>;
+
+  return (
+    <div className={styles.container}>
+      <nav className={styles.navbar}>
+        <div className={styles.navLeft}>
+          <h1 className={styles.logo} onClick={() => router.push('/home')}>CruzUrban</h1>
+          <div className={styles.navLinks}>
+            <Link href="/categorias">Categorías</Link>
+            <Link href="/ubicacion">Ubicación</Link>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Redes</a>
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
           </div>
         </div>
 
         <div className={styles.navRight}>
           {isAdmin && (
             <div className={styles.adminSection}>
+<<<<<<< HEAD
               <Link href="/pedidos">Pedidos</Link>
               <Link href="/estadisticas">Estadísticas</Link>
               <Link href="/inventario">Inventario</Link>
@@ -226,10 +290,23 @@ export default function HomePage() {
               <path d="M16 10a4 4 0 01-8 0" />
             </svg>
             {cartCount > 0 && <span className={styles.badge}>{cartCount}</span>}
+=======
+              <Link href="/usuarios">Usuarios</Link>
+              <Link href="/estadisticas">Estadísticas</Link>
+              <Link href="/pedidos">Pedidos</Link>
+            </div>
+          )}
+
+          <Link href="/carrito">
+            <div className={styles.cartContainer}>
+              🛒 {cartCount > 0 && <span className={styles.badge}>{cartCount}</span>}
+            </div>
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
           </Link>
 
           <span className={styles.userEmail}>{user?.email}</span>
           <button onClick={handleLogout} className={styles.logoutBtn}>Salir</button>
+<<<<<<< HEAD
 
           {/* Hamburguesa móvil */}
           <button
@@ -370,6 +447,49 @@ export default function HomePage() {
       <footer className={styles.footer}>
         <span className={styles.footerLogo}>CruzUrban</span>
         <span className={styles.footerCopy}>© 2026 UrbanStyle — Minimal Streetwear</span>
+=======
+        </div>
+      </nav>
+
+      <section className={styles.hero}>
+        <div className={styles.heroContent}>
+          <h2>Nueva Colección 2026</h2>
+          <p>Lo mejor de la moda urbana minimal.</p>
+          <button className={styles.heroBtn} onClick={() => document.getElementById('productos')?.scrollIntoView({ behavior: 'smooth' })}>
+            Ver Productos
+          </button>
+        </div>
+      </section>
+
+      <section id="productos" className={styles.productsSection}>
+        <h3>Productos Destacados</h3>
+        <div className={styles.productsGrid}>
+          {productos.map((producto) => (
+            <div key={producto.id} className={styles.card}>
+              {producto.categorias && <span className={styles.categoryBadge}>{producto.categorias.nombre}</span>}
+              <div className={styles.imageWrapper}>
+                <img src={producto.imagen} alt={producto.nombre} className={styles.productImg} />
+              </div>
+              <div className={styles.cardBody}>
+                <span className={styles.brandTag}>{producto.marca}</span>
+                <h4>{producto.nombre}</h4>
+                <p className={styles.price}>Bs. {producto.precio}</p>
+                <button 
+                  className={styles.buyBtn} 
+                  disabled={addingId === producto.id}
+                  onClick={() => handleAddToCart(producto)}
+                >
+                  {addingId === producto.id ? 'Añadiendo...' : 'Añadir al carrito'}
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <footer className={styles.footer}>
+        © 2026 UrbanStyle — Minimal Streetwear
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
       </footer>
     </div>
   );

@@ -45,7 +45,10 @@
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s ease;
+<<<<<<< HEAD
   white-space: nowrap; /* Evita que el texto del botón se rompa en dos líneas */
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .backBtn:hover {
@@ -65,6 +68,16 @@
   gap: 50px;
 }
 
+<<<<<<< HEAD
+=======
+@media (max-width: 1000px) {
+  .content {
+    grid-template-columns: 1fr;
+    padding: 0 30px;
+  }
+}
+
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 /* =========================
    LISTA PRODUCTOS
 ========================= */
@@ -237,6 +250,7 @@
 
 .shopBtn:hover {
   background: #333;
+<<<<<<< HEAD
 }
 
 /* =========================================
@@ -317,4 +331,6 @@
   .empty {
     margin-top: 80px;
   }
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }

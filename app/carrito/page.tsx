@@ -45,7 +45,11 @@ export default function CarritoPage() {
     const fetchCarrito = async () => {
       const { data: { user } } = await supabase.auth.getUser();
       if (!user) {
+<<<<<<< HEAD
         router.push('/home');
+=======
+        router.push('/login');
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
         return;
       }
       setUser(user);

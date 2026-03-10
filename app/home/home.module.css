@@ -1,4 +1,5 @@
 /* =========================
+<<<<<<< HEAD
    CONTENEDOR PRINCIPAL
 ========================= */
 .container {
@@ -12,10 +13,23 @@
    LOADING
 ========================= */
 .loadingScreen {
+=======
+   GLOBAL
+========================= */
+.container {
+  min-height: 100vh;
+  background: #f4f4f4;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+}
+
+.loading {
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+<<<<<<< HEAD
   background: var(--bg-global, #fafafa);
 }
 
@@ -52,22 +66,33 @@
 @keyframes loadFill {
   0%   { transform: translateX(-100%); }
   100% { transform: translateX(350%); }
+=======
+  font-size: 18px;
+  font-weight: 600;
+  background: #f4f4f4;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 /* =========================
    NAVBAR
 ========================= */
 .navbar {
+<<<<<<< HEAD
   background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   padding: 16px clamp(16px, 5vw, 60px);
+=======
+  background: white;
+  padding: 22px 70px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
   display: flex;
   justify-content: space-between;
   align-items: center;
   position: sticky;
   top: 0;
   z-index: 1000;
+<<<<<<< HEAD
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
@@ -101,10 +126,26 @@
 .logoAccent {
   font-weight: 400;
   letter-spacing: 2px;
+=======
+  border-bottom: 1px solid #eaeaea;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  opacity: 0.7;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .navLinks {
   display: flex;
+<<<<<<< HEAD
   gap: clamp(16px, 2.5vw, 28px);
   align-items: center;
 }
@@ -204,11 +245,39 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+=======
+  gap: 30px;
+  margin-left: 40px;
+}
+
+.navLinks a {
+  color: #555;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.navLinks a:hover {
+  color: black;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.userEmail {
+  font-size: 13px;
+  color: #777;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .logoutBtn {
   background: transparent;
   border: 1px solid #ddd;
+<<<<<<< HEAD
   padding: 7px clamp(10px, 1.5vw, 16px);
   border-radius: 30px;
   font-weight: 600;
@@ -246,10 +315,25 @@
   transition: all 0.25s ease;
 }
 
+=======
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logoutBtn:hover {
+  background: black;
+  color: white;
+}
+
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 /* =========================
    HERO
 ========================= */
 .hero {
+<<<<<<< HEAD
   position: relative;
   min-height: clamp(480px, 85vh, 900px);
   display: flex;
@@ -315,10 +399,40 @@
   transition: all 0.25s ease;
   letter-spacing: 0.3px;
   white-space: nowrap;
+=======
+  background: linear-gradient(to bottom, #ffffff, #f0f0f0);
+  padding: 160px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  font-size: 18px;
+}
+
+.heroBtn {
+  margin-top: 40px;
+  padding: 14px 35px;
+  border: 1px solid black;
+  background: black;
+  color: white;
+  font-weight: 700;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s ease;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .heroBtn:hover {
   background: #333;
+<<<<<<< HEAD
   border-color: #333;
   transform: translateY(-1px);
 }
@@ -407,10 +521,28 @@
   color: #aaa;
   font-size: 15px;
   padding: 40px 0;
+=======
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.productsSection {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.productsSection h3 {
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .productsGrid {
   display: grid;
+<<<<<<< HEAD
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: clamp(14px, 2.5vw, 32px);
 }
@@ -428,15 +560,39 @@
 .card:hover {
   transform: translateY(-6px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.10);
+=======
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* =========================
+   CARD STREET CLEAN
+========================= */
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .imageWrapper {
   overflow: hidden;
+<<<<<<< HEAD
   background: #f7f7f7;
+=======
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
 
 .productImg {
   width: 100%;
+<<<<<<< HEAD
   height: clamp(180px, 28vw, 290px);
   object-fit: cover;
   transition: transform 0.5s ease;
@@ -631,11 +787,79 @@
 
 .socialIcon { font-size: clamp(18px, 2vw, 22px); }
 
+=======
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.card:hover .productImg {
+  transform: scale(1.05);
+}
+
+/* Badge categoría */
+.categoryBadge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: black;
+  color: white;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 20px;
+}
+
+/* Contenido */
+.cardBody {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brandTag {
+  color: #999;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cardBody h4 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 900;
+  color: black;
+}
+
+.buyBtn {
+  margin-top: 15px;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buyBtn:hover {
+  background: #333;
+}
+
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 /* =========================
    FOOTER
 ========================= */
 .footer {
   background: white;
+<<<<<<< HEAD
   padding: clamp(22px, 3vw, 34px) clamp(16px, 5vw, 60px);
   display: flex;
   justify-content: space-between;
@@ -725,4 +949,11 @@
     flex-direction: column;
     text-align: center;
   }
+=======
+  padding: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  border-top: 1px solid #eee;
+>>>>>>> 09705b5ef8f29b3fac8a118095fc06c0caca9ac8
 }
