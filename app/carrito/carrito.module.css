@@ -45,6 +45,7 @@
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s ease;
+  white-space: nowrap; /* Evita que el texto del botón se rompa en dos líneas */
 }
 
 .backBtn:hover {
@@ -62,13 +63,6 @@
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 50px;
-}
-
-@media (max-width: 1000px) {
-  .content {
-    grid-template-columns: 1fr;
-    padding: 0 30px;
-  }
 }
 
 /* =========================
@@ -243,4 +237,84 @@
 
 .shopBtn:hover {
   background: #333;
+}
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVE DESIGN)
+========================================= */
+
+/* TABLETS Y PANTALLAS MEDIANAS */
+@media (max-width: 1000px) {
+  .header {
+    padding: 20px 40px;
+  }
+  
+  .content {
+    grid-template-columns: 1fr; /* Cambia a 1 sola columna */
+    padding: 0 40px;
+    gap: 40px;
+  }
+
+  .summary {
+    position: static; /* Evita comportamientos raros del sticky en 1 columna */
+  }
+}
+
+/* MÓVILES (iPhone 15 y similares) */
+@media (max-width: 600px) {
+  .header {
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  .backBtn {
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+
+  .content {
+    margin: 30px auto;
+    padding: 0 15px;
+    gap: 30px;
+  }
+
+  .list, .summary {
+    padding: 25px 20px;
+    border-radius: 15px;
+  }
+
+  /* Transformar la tarjeta del producto a vertical */
+  .itemCard {
+    flex-direction: column; /* Apila imagen, info y precio */
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 25px 0;
+  }
+
+  .itemCard img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .itemInfo {
+    align-items: center; /* Centrar textos */
+  }
+
+  .itemTotal {
+    align-items: center; /* Centrar precio y botón */
+    flex-direction: column-reverse; /* Pone el botón de eliminar abajo del precio */
+    gap: 10px;
+    margin-top: 5px;
+  }
+
+  .empty {
+    margin-top: 80px;
+  }
 }

@@ -1,0 +1,170 @@
+/* =========================
+   WRAPPER Y CONTENEDOR
+========================= */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-global, #fafafa);
+  font-family: var(--font-main, sans-serif);
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  padding: clamp(28px, 5vw, 50px) clamp(24px, 4vw, 40px);
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  border: 1px solid #f0f0f0;
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.09);
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+.title {
+  margin: 0;
+  font-size: clamp(22px, 3.5vw, 28px);
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: var(--text-main, #111);
+  text-align: center;
+}
+
+.subtitle {
+  color: #aaa;
+  text-align: center;
+  margin-top: 8px;
+  margin-bottom: clamp(24px, 4vw, 35px);
+  font-size: clamp(13px, 1.3vw, 14px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* =========================
+   FORMULARIO E INPUTS
+========================= */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(14px, 2vw, 20px);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.inputGroup label {
+  font-size: clamp(10px, 0.9vw, 12px);
+  font-weight: 700;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input {
+  padding: clamp(11px, 1.5vw, 14px);
+  border: 1px solid #e8e8e8;
+  background: #fafafa;
+  border-radius: 10px;
+  font-size: clamp(13px, 1.3vw, 15px);
+  color: var(--text-main, #111);
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: var(--color-black, #111);
+  background: white;
+}
+
+/* =========================
+   BOTÓN SUBMIT
+========================= */
+.submitBtn {
+  margin-top: clamp(6px, 1vw, 15px);
+  padding: clamp(12px, 1.5vw, 14px);
+  background: var(--color-black, #111);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: clamp(13px, 1.3vw, 15px);
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  letter-spacing: 0.3px;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.submitBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================
+   MENSAJES DE ESTADO
+========================= */
+.errorBox {
+  background: #fef2f2;
+  color: #dc2626;
+  padding: clamp(10px, 1.5vw, 12px) clamp(12px, 2vw, 16px);
+  border-radius: 10px;
+  margin-bottom: clamp(14px, 2vw, 20px);
+  font-size: clamp(12px, 1.1vw, 13px);
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #fecaca;
+  line-height: 1.5;
+}
+
+.successBox {
+  background: #f0fdf4;
+  color: #059669;
+  padding: clamp(10px, 1.5vw, 12px) clamp(12px, 2vw, 16px);
+  border-radius: 10px;
+  margin-bottom: clamp(14px, 2vw, 20px);
+  font-size: clamp(12px, 1.1vw, 13px);
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #bbf7d0;
+  line-height: 1.5;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  margin-top: clamp(20px, 3vw, 30px);
+  text-align: center;
+  font-size: clamp(13px, 1.2vw, 14px);
+  color: #aaa;
+}
+
+.link {
+  color: var(--color-black, #111);
+  font-weight: 800;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  border-bottom: 1.5px solid currentColor;
+  padding-bottom: 1px;
+}
+
+.link:hover { opacity: 0.6; }

@@ -48,7 +48,7 @@ export default function AdministrarPedidosPage() {
     const fetchPedidos = async () => {
       const { data: { user } } = await supabase.auth.getUser();
       
-      // Verificación de seguridad básica (puedes mejorarla con RLS en Supabase)
+      // Verificación de seguridad básica
       if (!user || user.email !== 'fexen80441@bultoc.com') {
         alert("Acceso denegado. Solo para administradores.");
         router.push('/home');
@@ -132,10 +132,11 @@ export default function AdministrarPedidosPage() {
               </div>
 
               <div className={styles.infoGrid}>
+                {/* AQUI MOSTRAMOS EL ID ORIGINAL (El código UUID) */}
                 <div className={styles.infoBlock}>
                   <strong>Cliente (ID):</strong>
                   <p className={styles.userId} title={pedido.usuario_id}>
-                    {pedido.usuario_id.split('-')[0]}... {/* Mostramos solo el inicio del UUID */}
+                    {pedido.usuario_id.split('-')[0]}... 
                   </p>
                 </div>
                 <div className={styles.infoBlock}>
@@ -153,7 +154,7 @@ export default function AdministrarPedidosPage() {
                 <ul>
                   {pedido.pedidos_detalle.map(detalle => (
                     <li key={detalle.id}>
-                      {detalle.cantidad}x {detalle.productos.nombre} 
+                      {detalle.cantidad}x {detalle.productos?.nombre || 'Producto'} 
                       <span className={styles.itemSubtotal}> (Bs. {detalle.subtotal})</span>
                     </li>
                   ))}

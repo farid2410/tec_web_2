@@ -1,0 +1,259 @@
+/* =========================
+   GLOBAL
+========================= */
+.container {
+  min-height: 100vh;
+  background: var(--bg-global, #fafafa);
+  padding: clamp(28px, 5vw, 60px) clamp(16px, 5vw, 80px);
+  font-family: var(--font-main, sans-serif);
+  color: var(--text-main, #111);
+}
+
+.loading {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: clamp(15px, 2vw, 18px);
+  font-weight: 600;
+  background: var(--bg-global, #fafafa);
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.5vw, 30px);
+  margin-bottom: clamp(28px, 4vw, 50px);
+  flex-wrap: wrap;
+}
+
+.header h1 {
+  font-size: clamp(22px, 3.5vw, 32px);
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.backBtn {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: clamp(6px, 1vw, 8px) clamp(14px, 2vw, 18px);
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: clamp(12px, 1.2vw, 14px);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  color: #555;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.backBtn:hover {
+  background: var(--color-black, #111);
+  border-color: var(--color-black, #111);
+  color: white;
+}
+
+/* =========================
+   LAYOUT GRID (Form + Table)
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: clamp(16px, 2.5vw, 30px);
+  align-items: start;
+}
+
+/* =========================
+   CARDS CONTENEDOR
+========================= */
+.formContainer,
+.tableContainer {
+  background: white;
+  border-radius: 18px;
+  padding: clamp(20px, 3vw, 32px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formContainer:hover,
+.tableContainer:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.09);
+}
+
+.formContainer h3,
+.tableContainer h3 {
+  font-size: clamp(15px, 1.8vw, 20px);
+  font-weight: 800;
+  margin: 0 0 clamp(16px, 2.5vw, 24px) 0;
+  padding-bottom: clamp(12px, 1.5vw, 16px);
+  border-bottom: 1px solid #f0f0f0;
+  letter-spacing: -0.3px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.5vw, 15px);
+}
+
+.row {
+  display: flex;
+  gap: clamp(10px, 1.5vw, 15px);
+}
+
+.row > div { flex: 1; }
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.inputGroup label {
+  font-size: clamp(10px, 0.9vw, 12px);
+  text-transform: uppercase;
+  color: #aaa;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.input {
+  padding: clamp(10px, 1.3vw, 13px) clamp(12px, 1.5vw, 15px);
+  border-radius: 10px;
+  border: 1px solid #e8e8e8;
+  background: #fafafa;
+  font-size: clamp(13px, 1.2vw, 14px);
+  font-weight: 600;
+  color: #333;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: var(--color-black, #111);
+  background: white;
+}
+
+.submitBtn {
+  margin-top: clamp(10px, 1.5vw, 15px);
+  padding: clamp(11px, 1.5vw, 14px);
+  background: var(--color-black, #111);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: clamp(13px, 1.3vw, 15px);
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  letter-spacing: 0.3px;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.submitBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================
+   TABLA DE PRODUCTOS
+========================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: clamp(12px, 1.2vw, 14px);
+}
+
+.table th {
+  padding: clamp(10px, 1.5vw, 15px);
+  font-size: clamp(10px, 0.9vw, 12px);
+  text-transform: uppercase;
+  color: #aaa;
+  font-weight: 700;
+  border-bottom: 2px solid #f0f0f0;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: clamp(10px, 1.5vw, 15px);
+  border-bottom: 1px solid #f5f5f5;
+  color: #555;
+  font-weight: 500;
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+.table td strong {
+  color: var(--color-black, #111);
+  font-weight: 700;
+}
+
+/* ESTADOS DE STOCK */
+.stockOk {
+  display: inline-block;
+  color: #059669;
+  font-weight: 700;
+  background: #ecfdf5;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: clamp(11px, 1vw, 13px);
+  border: 1px solid #d1fae5;
+}
+
+.stockLow {
+  display: inline-block;
+  color: #dc2626;
+  font-weight: 700;
+  background: #fef2f2;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: clamp(11px, 1vw, 13px);
+  border: 1px solid #fecaca;
+}
+
+/* =========================
+   BREAKPOINTS
+   Solo para lo que clamp()
+   no puede resolver solo
+========================= */
+
+/* Tablet: layout de 1 columna */
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Móvil: .row a columna, tabla scrolleable */
+@media (max-width: 560px) {
+  .row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tableContainer {
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 420px;
+  }
+}
